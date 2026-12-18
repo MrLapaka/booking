@@ -1,6 +1,6 @@
-import { Container } from "../../shared/ui/Container";
+import { Container } from "@/shared/ui/Container";
 
-const page = () => {
+export function HotelsPage() {
   return (
     <main>
       <Container>
@@ -8,6 +8,4 @@ const page = () => {
       </Container>
     </main>
   );
-};
-
-export default page;
+}
