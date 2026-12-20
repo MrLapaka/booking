@@ -1,6 +1,6 @@
 import { Container } from "@/shared/ui/Container";
 
-export function HotelsPage() {
+export default function HotelsPage() {
   return (
     <main>
       <Container>
